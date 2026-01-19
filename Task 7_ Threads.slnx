@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="01-Text Search Engine Using _CancellationTokenSource/01-Text Search Engine Using _CancellationTokenSource.csproj" Id="ca38f9fd-8abd-42c0-8b41-c06ebb884825" />
+  <Project Path="01-Text Search Engine/00-Text Search Engine.csproj" />
+  <Project Path="02-Producer_Consumer Problem/02-Producer_Consumer Problem.csproj" Id="cf3f455d-3d6d-4fc7-913f-2d888e032976" />
+</Solution>
